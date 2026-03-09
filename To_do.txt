@@ -1,0 +1,2 @@
+-replace random.shuffle()
+-add 3 card bonus
